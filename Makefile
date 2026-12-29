@@ -1,3 +1,5 @@
+export RUBYLIB := ./lib$(if $(RUBYLIB),:$(RUBYLIB))
+
 default: install
 
 all: hooks install build
