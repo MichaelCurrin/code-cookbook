@@ -77,7 +77,7 @@ with io.open('io_test_s_b.txt', 'wb') as f:
 ### Implications
 
 Binary mode is preferred for writing text files because of how newline
-characters are handled platform indepedent.
+characters are handled platform independent.
 
 However, if you have a unicode string to write out in binary mode ('wb'),
 if you write with `io.open` you get a viewable encoded text file but if

@@ -11,7 +11,7 @@ The examples here wait for a node to be rendered and then do something do it lik
 
 ## Using animation frame
 
-Listen for repaints triggers, when the visible portion of the screen changes. This could be because of the elements added or update as nodes, or CSS changes like visiblity changes or color.
+Listen for repaints triggers, when the visible portion of the screen changes. This could be because of the elements added or update as nodes, or CSS changes like visibility changes or color.
 
 - [requestAnimationFrame](https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame)
 
@@ -86,7 +86,7 @@ observer.observe(targetNode, config);
 observer.disconnect();
 ```
 
-Or this. Wait for body to be ready and then add an elemen to it.
+Or this. Wait for body to be ready and then add an element to it.
 
 ```javascript
 const config = {attributes: false, childList: true, characterData: false, subtree:true}
@@ -111,12 +111,12 @@ $("body").append(myElement);
 
 ## ResizeObserver
 
-In one case, solutions like setTimeout or MutationObserver weren't totally realiable.
+In one case, solutions like setTimeout or MutationObserver weren't totally reliable.
 
 - [ResizeObserver](https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver)
     > Implementations should, if they follow the specification, invoke resize events before paint and after layout.
 
-Te observer always fires after layout, thus we should be able to get the correct dimensions of the observed element. 
+The observer always fires after layout, thus we should be able to get the correct dimensions of the observed element.
 
 As a bonus the observer already returns the dimensions of the element. Therefore we don't even need to call something like `offsetWidth` (even though it should work too).
 

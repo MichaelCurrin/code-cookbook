@@ -177,7 +177,7 @@
 
 <h2 id="using-animation-frame">Using animation frame</h2>
 
-<p>Listen for repaints triggers, when the visible portion of the screen changes. This could be because of the elements added or update as nodes, or CSS changes like visiblity changes or color.</p>
+<p>Listen for repaints triggers, when the visible portion of the screen changes. This could be because of the elements added or update as nodes, or CSS changes like visibility changes or color.</p>
 
 <ul>
   <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame">requestAnimationFrame</a></li>
@@ -253,7 +253,7 @@
 <span class="nx">observer</span><span class="p">.</span><span class="nf">disconnect</span><span class="p">();</span>
 </code></pre></div></div>
 
-<p>Or this. Wait for body to be ready and then add an elemen to it.</p>
+<p>Or this. Wait for body to be ready and then add an element to it.</p>
 
 <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">const</span> <span class="nx">config</span> <span class="o">=</span> <span class="p">{</span><span class="na">attributes</span><span class="p">:</span> <span class="kc">false</span><span class="p">,</span> <span class="na">childList</span><span class="p">:</span> <span class="kc">true</span><span class="p">,</span> <span class="na">characterData</span><span class="p">:</span> <span class="kc">false</span><span class="p">,</span> <span class="na">subtree</span><span class="p">:</span><span class="kc">true</span><span class="p">}</span>
 
@@ -276,7 +276,7 @@
 
 <h2 id="resizeobserver">ResizeObserver</h2>
 
-<p>In one case, solutions like setTimeout or MutationObserver weren’t totally realiable.</p>
+<p>In one case, solutions like setTimeout or MutationObserver weren’t totally reliable.</p>
 
 <ul>
   <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver">ResizeObserver</a>
@@ -286,7 +286,7 @@
   </li>
 </ul>
 
-<p>Te observer always fires after layout, thus we should be able to get the correct dimensions of the observed element.</p>
+<p>The observer always fires after layout, thus we should be able to get the correct dimensions of the observed element.</p>
 
 <p>As a bonus the observer already returns the dimensions of the element. Therefore we don’t even need to call something like <code class="language-plaintext highlighter-rouge">offsetWidth</code> (even though it should work too).</p>
 

@@ -20,7 +20,7 @@ Based on:
 - [source](https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/)
 - [source](https://www.cyberciti.biz/faq/how-to-create-a-sudo-user-on-ubuntu-linux-server/)
 
-### 1. Add host machine's indentity
+### 1. Add host machine's identity
 
 The host is the one you plan to use directly (like your laptop), while the target server is one you are connecting to (a laptop in another room or in another building or a remote server in the cloud).
 

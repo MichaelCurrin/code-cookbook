@@ -19,7 +19,7 @@ window.location.replace("/");
 
 ```javascript
 function redirectToHome() {
-  alert("This is a restriced page and you are not logged in. Please login from the homepage");
+  alert("This is a restricted page and you are not logged in. Please login from the homepage");
 
   window.location.href = "/";
 }

@@ -60,7 +60,7 @@ Do any one of these approaches to get Python 3.8. I tried with `3.9` but got an 
  
 ### Deploy site
 
-When you build your site, you'll see output like, based on teh 
+When you build your site, you'll see output like, based on the
 
 ```
 3:18:05 PM: Python version set to 3.8

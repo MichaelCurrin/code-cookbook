@@ -232,7 +232,7 @@
   <li>Using a <code class="language-plaintext highlighter-rouge">Dockerfile</code> file and docker compose (with volumes) might more convenient (less to type) than using the Jekyll container executable approach here. Maybe using <code class="language-plaintext highlighter-rouge">make</code> instead (though that is not standard on Windows). Note that <code class="language-plaintext highlighter-rouge">Dockerfile</code> is useful if you need to add Node.js to your container and you can still use volumes so you can edit code on the host. See the end of this guide.</li>
   <li>On this page below are low-level commands which means more to type (or paste) each time but they don’t rely on any configs like <code class="language-plaintext highlighter-rouge">Dockerfile</code>, so are easy to experiment with.</li>
   <li>For using container steps in CI, see the <a href="({% link recipes/ci-cd/github-actions/workflows/jekyll/build/index.md %})">Jekyll on GH Actions</a> recipes.</li>
-  <li>The <code class="language-plaintext highlighter-rouge">--rm</code> flag will delete a container after it is run. Useful if you want to run the Jekyll container as an executable. Using volumes, the output will be persisted outside the container. But you should leave out the flag when you want to perist gems inside the container.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">--rm</code> flag will delete a container after it is run. Useful if you want to run the Jekyll container as an executable. Using volumes, the output will be persisted outside the container. But you should leave out the flag when you want to persist gems inside the container.</li>
   <li>We use the <code class="language-plaintext highlighter-rouge">volume</code> flag so that we can mount the project in the container as <code class="language-plaintext highlighter-rouge">/srv/jekyll</code>. Any operations in the container like gems in <code class="language-plaintext highlighter-rouge">vendor</code> and output in <code class="language-plaintext highlighter-rouge">_site</code> are persisted on the host.</li>
 </ul>
 
@@ -412,7 +412,7 @@ Running bundle install in /srv/jekyll...
 
 <p>Use the container built on a Dockerfile as set up above.</p>
 
-<p>We use <code class="language-plaintext highlighter-rouge">rm</code> here to delete the container each time as we don’t care about persisting any data in the container. And if you don’t use the flag, then you’ll end up creating a whole of lot of identical containers everytime you run <code class="language-plaintext highlighter-rouge">docker run</code> or <code class="language-plaintext highlighter-rouge">docker build</code>, which you’ll have to cleanup later.</p>
+<p>We use <code class="language-plaintext highlighter-rouge">rm</code> here to delete the container each time as we don’t care about persisting any data in the container. And if you don’t use the flag, then you’ll end up creating a whole of lot of identical containers every time you run <code class="language-plaintext highlighter-rouge">docker run</code> or <code class="language-plaintext highlighter-rouge">docker build</code>, which you’ll have to cleanup later.</p>
 
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>docker build <span class="nt">--rm</span> <span class="nt">-t</span> my_app:latest <span class="nb">.</span>
 </code></pre></div></div>

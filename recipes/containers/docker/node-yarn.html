@@ -213,7 +213,7 @@
 
 <p>On the <code class="language-plaintext highlighter-rouge">curl</code> line, use <code class="language-plaintext highlighter-rouge">setup_14.x</code> or <code class="language-plaintext highlighter-rouge">setup_16.x</code> for example (using a literal letter <code class="language-plaintext highlighter-rouge">x</code>).</p>
 
-<p>Based on <a href="https://github.com/nodesource/distributions/blob/master/README.md#installation-instructionsd">Installation instructions</a> in the Node docs, which covers Ubuntu and Debian. The docs don’t say that you need to run <code class="language-plaintext highlighter-rouge">update</code> after adding the souce.</p>
+<p>Based on <a href="https://github.com/nodesource/distributions/blob/master/README.md#installation-instructionsd">Installation instructions</a> in the Node docs, which covers Ubuntu and Debian. The docs don’t say that you need to run <code class="language-plaintext highlighter-rouge">update</code> after adding the source.</p>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">Dockerfile</code>
@@ -261,7 +261,7 @@
 <ul>
   <li><code class="language-plaintext highlighter-rouge">DEBIAN_FRONTEND</code> is set to avoid the flow to set region for tzdata.</li>
   <li>It found I got errors consistently on <code class="language-plaintext highlighter-rouge">apt update</code> so switched to <code class="language-plaintext highlighter-rouge">apt-get update</code>.</li>
-  <li>Adding <code class="language-plaintext highlighter-rouge">apt-utils</code> is not neeeded, but prevents error when using <code class="language-plaintext highlighter-rouge">debconf</code>.</li>
+  <li>Adding <code class="language-plaintext highlighter-rouge">apt-utils</code> is not needed, but prevents error when using <code class="language-plaintext highlighter-rouge">debconf</code>.</li>
   <li>There is <em>already</em> an <code class="language-plaintext highlighter-rouge">apt</code> packaged called <code class="language-plaintext highlighter-rouge">yarn</code> which is unrelated to JavaScript, so be sure to remove it.</li>
   <li>Install <code class="language-plaintext highlighter-rouge">gnupg</code> for <code class="language-plaintext highlighter-rouge">apt-key</code> to work on the <code class="language-plaintext highlighter-rouge">curl</code> line.</li>
 </ul>
