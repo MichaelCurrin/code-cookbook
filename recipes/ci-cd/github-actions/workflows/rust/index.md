@@ -12,7 +12,7 @@ See [Rust](https://michaelcurrin.github.io/dev-resources/resources/rust/) in Dev
 
 This is based on the default workflow that GH Actions recommends to you.
 
-This uses Rust that is already set up in the enviroment.
+This uses Rust that is already set up in the environment.
 
 - `main.yml`
     ```yaml

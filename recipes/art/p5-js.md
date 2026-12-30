@@ -38,7 +38,7 @@ Load using package installed with NPM.
 
 From [Get started](https://p5js.org/get-started/).
 
-### Elipse
+### Ellipse
 
 ```javascript
 function setup() {

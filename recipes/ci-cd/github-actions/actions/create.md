@@ -19,7 +19,7 @@ Create a repo which has at least these files:
 
 ## Contents
 
-Example `Dockefile` contents with placeholder values:
+Example `Dockerfile` contents with placeholder values:
 
 ```docker
 FROM debian:9.5-slim

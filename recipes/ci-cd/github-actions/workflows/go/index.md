@@ -24,7 +24,7 @@ See [Build and release assets][] workflows section.
 
 ### CI
 
-Use [Go Releaser][] action to handle the steps for you in a single action. This makes it easy to maintain and reuse the workflow across Go projecs. It includes support for compiling across platforms too.
+Use [Go Releaser][] action to handle the steps for you in a single action. This makes it easy to maintain and reuse the workflow across Go projects. It includes support for compiling across platforms too.
 
 
 [Build and release assets]: {% link recipes/ci-cd/github-actions/workflows/build-release-assets/index.md %}

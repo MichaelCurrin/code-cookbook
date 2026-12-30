@@ -12,7 +12,7 @@ Add an excludes file to your ignore file.
 $ git config --global core.excludesfile '~/.gitignore'
 ```
 
-Note the quotes to _prevent_ tilde expansion in the shell. This makes it more reusuable, like if you have the same config on differen machines with different usernames or operating systems, you won't have `/home/mcurrin` or whatever hardcoded in there. 
+Note the quotes to _prevent_ tilde expansion in the shell. This makes it more reusable, like if you have the same config on different machines with different usernames or operating systems, you won't have `/home/mcurrin` or whatever hardcoded in there.
 
 Or add the following to your `~/.gitconfig` config file directly, then save it.
 

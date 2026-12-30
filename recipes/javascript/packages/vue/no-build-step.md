@@ -10,7 +10,7 @@ Here is how to add Vue to your site - without a build step. You don't need Vue C
 
 ## Loading Production Vue
 
-From [Without Build Tools](https://v3.vuejs.org/guide/tooling/deployment.html#without-build-tools) on the Production deployment gude on the Vue docs.
+From [Without Build Tools](https://v3.vuejs.org/guide/tooling/deployment.html#without-build-tools) on the Production deployment guide on the Vue docs.
 
 > If you are using the full build, i.e. directly including Vue via a script tag without a build tool, make sure to use the minified version for production. This can be found in the Installation guide.
 

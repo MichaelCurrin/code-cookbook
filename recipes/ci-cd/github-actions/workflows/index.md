@@ -13,7 +13,7 @@ Here are some highlights.
 Here are some popular things to do:
 
 - Quality and security
-    - Test for application for quality and security vulnerabities.
+    - Test for application for quality and security vulnerabilities.
     - e.g. Use Python/Node/Ruby to run lint and unit steps your a main branch or a Pull Request.
     - e.g. Run [CodeQL][] scans on commits and on a schedule, using GitHub's [codeql-action][] action.
 - Distribute

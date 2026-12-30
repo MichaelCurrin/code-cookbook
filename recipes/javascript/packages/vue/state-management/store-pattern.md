@@ -100,7 +100,7 @@ const store = {
 
     export default store
     ```
-- `App.vue` - Vue file. Set up app using the store. For demostration, here we actually have two App components using the same store and mount them on different elements. These could be on the same or different pages.
+- `App.vue` - Vue file. Set up app using the store. For demonstration, here we actually have two App components using the same store and mount them on different elements. These could be on the same or different pages.
     ```javascript
     import { createApp } from "vue"
     import store from "./store.js"

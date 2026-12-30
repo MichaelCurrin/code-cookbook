@@ -28,7 +28,7 @@ If you prefer using `yarn` you can use it here and in the next section.
 
 These samples also use the versions of Node and Yarn which have _already_ been set up for you in the GH Actions environment. These will probably be latest or close to latest versions.
 
-If you want more control like a specific version of Node or a matrix of Node versionns, see the [NPM][] recipes section which uses the `setup-node` action.
+If you want more control like a specific version of Node or a matrix of Node versions, see the [NPM][] recipes section which uses the `setup-node` action.
 
 ### Standard NPM sample
 

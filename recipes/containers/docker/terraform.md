@@ -48,7 +48,7 @@ You can use:
 $ docker run --rm -i -t hashicorp/terraform:light plan main.tf
 ```
 
-Use `--rm` to remove it on each run - otherwise you create an container each time which doesn't get resused on the next run.
+Use `--rm` to remove it on each run - otherwise you create an container each time which doesn't get reused on the next run.
 
 Or use a target version such as `0.12.20`:
 

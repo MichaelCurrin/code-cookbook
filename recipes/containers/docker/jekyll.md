@@ -53,7 +53,7 @@ The docker command is just long to write, you probably want to use an alias, `Ma
 - Using a `Dockerfile` file and docker compose (with volumes) might more convenient (less to type) than using the Jekyll container executable approach here. Maybe using `make` instead (though that is not standard on Windows). Note that `Dockerfile` is useful if you need to add Node.js to your container and you can still use volumes so you can edit code on the host. See the end of this guide.
 - On this page below are low-level commands which means more to type (or paste) each time but they don't rely on any configs like `Dockerfile`, so are easy to experiment with.
 - For using container steps in CI, see the [Jekyll on GH Actions][] recipes.
-- The `--rm` flag will delete a container after it is run. Useful if you want to run the Jekyll container as an executable. Using volumes, the output will be persisted outside the container. But you should leave out the flag when you want to perist gems inside the container.
+- The `--rm` flag will delete a container after it is run. Useful if you want to run the Jekyll container as an executable. Using volumes, the output will be persisted outside the container. But you should leave out the flag when you want to persist gems inside the container.
 - We use the `volume` flag so that we can mount the project in the container as `/srv/jekyll`. Any operations in the container like gems in `vendor` and output in `_site` are persisted on the host.
 
 [Jekyll on GH Actions]: ({% link recipes/ci-cd/github-actions/workflows/jekyll/build/index.md %})
@@ -234,7 +234,7 @@ If you don't provide any arguments, the container will show the Jekyll command h
 
 Use the container built on a Dockerfile as set up above.
 
-We use `rm` here to delete the container each time as we don't care about persisting any data in the container. And if you don't use the flag, then you'll end up creating a whole of lot of identical containers everytime you run `docker run` or `docker build`, which you'll have to cleanup later.
+We use `rm` here to delete the container each time as we don't care about persisting any data in the container. And if you don't use the flag, then you'll end up creating a whole of lot of identical containers every time you run `docker run` or `docker build`, which you'll have to cleanup later.
 
 ```sh
 $ docker build --rm -t my_app:latest .

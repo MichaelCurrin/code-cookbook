@@ -10,7 +10,7 @@ The focus here is on the `help` target and some other targets are covered so you
 
 ### Basic
 
-Find lines starting with lowercase letters or comments. This excludes `.HOOKS` and any constants (typicall set using uppercase). This excludes empty lines, so the output is tightly packed.
+Find lines starting with lowercase letters or comments. This excludes `.HOOKS` and any constants (typically set using uppercase). This excludes empty lines, so the output is tightly packed.
 
 - `Makefile`
 	```mk
@@ -44,7 +44,7 @@ Print lines that are not indented (targets and comments) or empty (so that empty
 
 ### Include echo lines
 
-If you use `@echo` within your targets, you can incldue them.
+If you use `@echo` within your targets, you can include them.
 
 Includes left-aligned, empty lines and echo lines.
 

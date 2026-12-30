@@ -33,7 +33,7 @@ This just demonstrates how to run a Hello World pipeline that will be run on eve
 
 ### Template
 
-This one was copied from the base workflow created through the GitHub Actions UI. It is close to the one above but with more commans.
+This one was copied from the base workflow created through the GitHub Actions UI. It is close to the one above but with more commands.
 
 - `.github/workflows/main.yml`
     ```yaml

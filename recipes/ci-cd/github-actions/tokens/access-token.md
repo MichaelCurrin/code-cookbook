@@ -26,7 +26,7 @@ description: A guide to the user-generated GitHub auth token for use in workflow
 
 ## Scopes
 
-See [Scopes for OAuth Apps](https://docs.github.com/en/developers/apps/scopes-for-oauth-apps) in the docs to see meanings forthe scope choices available.
+See [Scopes for OAuth Apps](https://docs.github.com/en/developers/apps/scopes-for-oauth-apps) in the docs to see meanings for the scope choices available.
 
 > `public_repo` - Limits access to public repositories. That includes read/write access to code...
 

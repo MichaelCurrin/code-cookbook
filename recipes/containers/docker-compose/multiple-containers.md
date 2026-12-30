@@ -2,7 +2,7 @@
 
 ## Sample
 
-## Strucure
+## Structure
 
 Say you have this setup for two containers in a repo:
 

@@ -90,7 +90,7 @@ Publish your extension using the CLI:
         ```sh
         $ vsce publish 1.2.3
         ```
-    - Publish an extisting tag. Note flags to avoid errors.
+    - Publish an existing tag. Note flags to avoid errors.
         ```sh
         $ vsce publish 1.2.3 --no-git-tag-version --no-update-package-json
         ```

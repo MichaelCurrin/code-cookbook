@@ -44,7 +44,7 @@ e.g.
 
 You might have to turn Wi-Fi off and on again to connect.
 
-Then check what your IP address is and you'll see the manaul address.
+Then check what your IP address is and you'll see the manual address.
 
 
 

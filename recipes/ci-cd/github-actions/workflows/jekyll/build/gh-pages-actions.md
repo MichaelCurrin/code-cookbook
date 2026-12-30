@@ -32,7 +32,7 @@ I haven't tried all these out and there are a lot more in the marketplace, using
 
 - [GH Marketplace](https://github.com/marketplace/actions/jekyll-actions) action
 
-This will build a Jekyll site and publish to `gh-pages` branch for oyu.
+This will build a Jekyll site and publish to `gh-pages` branch for you.
 
 The downsides of this action are:
 

@@ -121,7 +121,7 @@ include:
 
 ### Exclude from processing
 
-We want to only copy to the `_site` directory the files and directories which we want to be served publically.
+We want to only copy to the `_site` directory the files and directories which we want to be served publicly.
 
 Jekyll will ignore files starting with a dot or underscore, but there are other files we
 want to ignore. So set these below in your `exclude `field.

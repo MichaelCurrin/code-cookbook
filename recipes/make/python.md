@@ -262,7 +262,7 @@ dist: ## build the distributions
 pypi: ## upload the built distributions to PyPI.
 	python -m twine upload --verbose dist/*
 
-testpypi: ## upload the distrubutions to PyPI's testing server.
+testpypi: ## upload the distributions to PyPI's testing server.
 	python -m twine upload --verbose --repository testpypi dist/*
 ```
 

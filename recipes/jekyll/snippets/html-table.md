@@ -13,7 +13,7 @@ See also [Tabulate CSV Data](https://jekyllrb.com/tutorials/csv-to-table/) on th
 
 ## HTML vs Markdown
 
-Warning - you may have indention issues inside a Markdown file - where indented lines get turned into codeblocks instead of HTML. 
+Warning - you may have indentation issues inside a Markdown file - where indented lines get turned into codeblocks instead of HTML.
 
 To solve this, either make sure your page is `.html`. Or for a `.md` page, makes sure your includes file HTML.
 

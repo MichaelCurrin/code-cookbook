@@ -41,7 +41,7 @@ Similar to above, but instead of getting the Node version supported by APT (e.g.
 
 On the `curl` line, use `setup_14.x` or `setup_16.x` for example (using a literal letter `x`).
 
-Based on [Installation instructions](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructionsd) in the Node docs, which covers Ubuntu and Debian. The docs don't say that you need to run `update` after adding the souce.
+Based on [Installation instructions](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructionsd) in the Node docs, which covers Ubuntu and Debian. The docs don't say that you need to run `update` after adding the source.
 
 - `Dockerfile` 
     ```docker
@@ -85,6 +85,6 @@ Notes:
 
 - `DEBIAN_FRONTEND` is set to avoid the flow to set region for tzdata.
 - It found I got errors consistently on `apt update` so switched to `apt-get update`.
-- Adding `apt-utils` is not neeeded, but prevents error when using `debconf`.
+- Adding `apt-utils` is not needed, but prevents error when using `debconf`.
 - There is _already_ an `apt` packaged called `yarn` which is unrelated to JavaScript, so be sure to remove it.
 - Install `gnupg` for `apt-key` to work on the `curl` line.
